@@ -1,0 +1,12 @@
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\SharedKernel\bin\Debug\SharedKernel.dll
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\SharedKernel\bin\Debug\SharedKernel.pdb
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\SharedKernel\obj\Debug\SharedKernel.csproj.AssemblyReference.cache
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\SharedKernel\obj\Debug\SharedKernel.csproj.CoreCompileInputs.cache
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\SharedKernel\obj\Debug\SharedKernel.dll
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\SharedKernel\obj\Debug\SharedKernel.pdb
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\SharedKernel\bin\Debug\SharedKernel.dll
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\SharedKernel\bin\Debug\SharedKernel.pdb
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\SharedKernel\obj\Debug\SharedKernel.csproj.AssemblyReference.cache
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\SharedKernel\obj\Debug\SharedKernel.csproj.CoreCompileInputs.cache
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\SharedKernel\obj\Debug\SharedKernel.dll
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\SharedKernel\obj\Debug\SharedKernel.pdb

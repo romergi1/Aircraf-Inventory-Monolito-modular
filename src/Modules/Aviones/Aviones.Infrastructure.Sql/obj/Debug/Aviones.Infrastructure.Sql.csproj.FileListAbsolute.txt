@@ -1,0 +1,18 @@
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\bin\Debug\Modules.Aviones.Infrastructure.Sql.dll
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\bin\Debug\Modules.Aviones.Infrastructure.Sql.pdb
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\bin\Debug\SharedKernel.dll
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\bin\Debug\SharedKernel.pdb
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\obj\Debug\Aviones.Infrastructure.Sql.csproj.AssemblyReference.cache
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\obj\Debug\Aviones.Infrastructure.Sql.csproj.CoreCompileInputs.cache
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\obj\Debug\Aviones..2A828D74.Up2Date
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\obj\Debug\Modules.Aviones.Infrastructure.Sql.dll
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\obj\Debug\Modules.Aviones.Infrastructure.Sql.pdb
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\bin\Debug\Modules.Aviones.Infrastructure.Sql.dll
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\bin\Debug\Modules.Aviones.Infrastructure.Sql.pdb
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\bin\Debug\SharedKernel.dll
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\bin\Debug\SharedKernel.pdb
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\obj\Debug\Aviones.Infrastructure.Sql.csproj.AssemblyReference.cache
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\obj\Debug\Aviones.Infrastructure.Sql.csproj.CoreCompileInputs.cache
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\obj\Debug\Aviones..2A828D74.Up2Date
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\obj\Debug\Modules.Aviones.Infrastructure.Sql.dll
+D:\PARAL\DOTNET\MAS-ARQ-SOFT\ACTIVIDAD 2\MODULAR\AircraftSolutionManager\POSIBLE ENTREGA\AircraftSolutionManager\src\Modules\Aviones\Aviones.Infrastructure.Sql\obj\Debug\Modules.Aviones.Infrastructure.Sql.pdb

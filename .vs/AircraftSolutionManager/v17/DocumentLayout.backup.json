@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2D1C4C1-5B9B-4C5D-9F50-0D2CB3DDA3A5}|src\\SharedKernel\\SharedKernel.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\sharedkernel\\clsconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2D1C4C1-5B9B-4C5D-9F50-0D2CB3DDA3A5}|src\\SharedKernel\\SharedKernel.csproj|solutionrelative:src\\sharedkernel\\clsconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\host.web\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|solutionrelative:src\\host.web\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|d:\\paral\\dotnet\\mas-arq-soft\\actividad 2\\modular\\aircraftsolutionmanager\\posible entrega\\aircraftsolutionmanager\\src\\host.web\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|solutionrelative:src\\host.web\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\host.web\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|solutionrelative:src\\host.web\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\host.web\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|solutionrelative:src\\host.web\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\host.web\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|solutionrelative:src\\host.web\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA072C7-26B5-496A-9484-F976D1C6DBC5}|src\\Modules\\Usuarios\\Usuarios.Application\\Usuarios.Application.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\modules\\usuarios\\usuarios.application\\clsusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA072C7-26B5-496A-9484-F976D1C6DBC5}|src\\Modules\\Usuarios\\Usuarios.Application\\Usuarios.Application.csproj|solutionrelative:src\\modules\\usuarios\\usuarios.application\\clsusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262712C9-45D1-4B27-8FA2-65DE8CB6F091}|src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\Usuarios.Infraestructure.Sql.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\modules\\usuarios\\usuarios.infraestructure.sql\\clsuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262712C9-45D1-4B27-8FA2-65DE8CB6F091}|src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\Usuarios.Infraestructure.Sql.csproj|solutionrelative:src\\modules\\usuarios\\usuarios.infraestructure.sql\\clsuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A77E4A2-6B21-4C74-AF51-1B953B5B8D2C}|src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\Aviones.Infrastructure.Sql.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\modules\\aviones\\aviones.infrastructure.sql\\clspropiedadesplain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A77E4A2-6B21-4C74-AF51-1B953B5B8D2C}|src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\Aviones.Infrastructure.Sql.csproj|solutionrelative:src\\modules\\aviones\\aviones.infrastructure.sql\\clspropiedadesplain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A77E4A2-6B21-4C74-AF51-1B953B5B8D2C}|src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\Aviones.Infrastructure.Sql.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\modules\\aviones\\aviones.infrastructure.sql\\clsadminplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A77E4A2-6B21-4C74-AF51-1B953B5B8D2C}|src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\Aviones.Infrastructure.Sql.csproj|solutionrelative:src\\modules\\aviones\\aviones.infrastructure.sql\\clsadminplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B9E2C6A-6B7B-4A3F-8BBF-39C8E0A6A7F1}|src\\Modules\\Aviones\\Aviones.Application\\Aviones.Application.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\modules\\aviones\\aviones.application\\clspuenteadminavion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B9E2C6A-6B7B-4A3F-8BBF-39C8E0A6A7F1}|src\\Modules\\Aviones\\Aviones.Application\\Aviones.Application.csproj|solutionrelative:src\\modules\\aviones\\aviones.application\\clspuenteadminavion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262712C9-45D1-4B27-8FA2-65DE8CB6F091}|src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\Usuarios.Infraestructure.Sql.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\modules\\usuarios\\usuarios.infraestructure.sql\\clspropiedadesuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262712C9-45D1-4B27-8FA2-65DE8CB6F091}|src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\Usuarios.Infraestructure.Sql.csproj|solutionrelative:src\\modules\\usuarios\\usuarios.infraestructure.sql\\clspropiedadesuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\host.web\\menuprincipal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{0F4FE422-982A-4AD7-9CE4-4D01C3ABB955}|src\\Host.Web\\AircraftSolutionManager.csproj|solutionrelative:src\\host.web\\menuprincipal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsAdminPlane.cs",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\clsAdminPlane.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\clsAdminPlane.cs",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\clsAdminPlane.cs",
+              "RelativeToolTip": "src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\clsAdminPlane.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:04:10.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClspuenteAdminAvion.cs",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Aviones\\Aviones.Application\\ClspuenteAdminAvion.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Aviones\\Aviones.Application\\ClspuenteAdminAvion.cs",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Aviones\\Aviones.Application\\ClspuenteAdminAvion.cs",
+              "RelativeToolTip": "src\\Modules\\Aviones\\Aviones.Application\\ClspuenteAdminAvion.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:03:48.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "clsUser.cs",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\clsUser.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\clsUser.cs",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\clsUser.cs",
+              "RelativeToolTip": "src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\clsUser.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswDIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:03:22.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "src\\Host.Web\\Login.aspx.cs",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\Login.aspx.cs",
+              "RelativeToolTip": "src\\Host.Web\\Login.aspx.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAiwDsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:07:17.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "src\\Host.Web\\Default.aspx.cs",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\Default.aspx.cs",
+              "RelativeToolTip": "src\\Host.Web\\Default.aspx.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwBEAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:08:24.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "clsPropiedadesUser.cs",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\clsPropiedadesUser.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\clsPropiedadesUser.cs",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\clsPropiedadesUser.cs",
+              "RelativeToolTip": "src\\Modules\\Usuarios\\Usuarios.Infraestructure.Sql\\clsPropiedadesUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:03:18.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\Default.aspx",
+              "RelativeDocumentMoniker": "src\\Host.Web\\Default.aspx",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\Default.aspx",
+              "RelativeToolTip": "src\\Host.Web\\Default.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-21T16:02:18.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\Login.aspx",
+              "RelativeDocumentMoniker": "src\\Host.Web\\Login.aspx",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\Login.aspx",
+              "RelativeToolTip": "src\\Host.Web\\Login.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-21T16:01:42.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\Web.config",
+              "RelativeDocumentMoniker": "src\\Host.Web\\Web.config",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\Web.config",
+              "RelativeToolTip": "src\\Host.Web\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-21T16:05:07.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsCONEXION.cs",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\SharedKernel\\clsCONEXION.cs",
+              "RelativeDocumentMoniker": "src\\SharedKernel\\clsCONEXION.cs",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\SharedKernel\\clsCONEXION.cs",
+              "RelativeToolTip": "src\\SharedKernel\\clsCONEXION.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:04:43.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsPropiedadesPlain.cs",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\clsPropiedadesPlain.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\clsPropiedadesPlain.cs",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\clsPropiedadesPlain.cs",
+              "RelativeToolTip": "src\\Modules\\Aviones\\Aviones.Infrastructure.Sql\\clsPropiedadesPlain.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:04:12.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsUsuarios.cs",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Usuarios\\Usuarios.Application\\clsUsuarios.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Usuarios\\Usuarios.Application\\clsUsuarios.cs",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Modules\\Usuarios\\Usuarios.Application\\clsUsuarios.cs",
+              "RelativeToolTip": "src\\Modules\\Usuarios\\Usuarios.Application\\clsUsuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T16:03:05.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "menuPrincipal.aspx",
+              "DocumentMoniker": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\menuPrincipal.aspx",
+              "RelativeDocumentMoniker": "src\\Host.Web\\menuPrincipal.aspx",
+              "ToolTip": "D:\\PARAL\\DOTNET\\MAS-ARQ-SOFT\\ACTIVIDAD 2\\MODULAR\\AircraftSolutionManager\\POSIBLE ENTREGA\\AircraftSolutionManager\\src\\Host.Web\\menuPrincipal.aspx",
+              "RelativeToolTip": "src\\Host.Web\\menuPrincipal.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-21T16:02:02.257Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
